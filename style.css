@@ -1,0 +1,45 @@
+
+.seccion-encabezado {
+  background-color: #0d6efd; 
+}
+
+.seccion-naranja {
+  background-color: #fd7e14; 
+  border-radius: 8px;
+}
+
+.seccion-verde {
+  background-color: #198754; 
+  border-radius: 8px;
+}
+
+.seccion-morado {
+  background-color: #6f42c1; 
+  border-radius: 8px;
+}
+
+.seccion-azul-claro {
+  background-color: #e7f1ff;
+  border: 1px solid #cce0ff;
+  border-radius: 8px;
+}
+
+.seccion-gris-claro {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+}
+
+.seccion-pie {
+  background-color: #6c757d; 
+}
+
+
+.seccion-naranja,
+.seccion-verde,
+.seccion-morado,
+.seccion-encabezado,
+.seccion-pie {
+  color: white;
+}
+
